@@ -1,0 +1,22 @@
+{
+  "name": "swaglabs147",
+  "version": "1.0.0",
+  "description": "Automacao do site swag labs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "e2e",
+    "regression"
+  ],
+  "author": "Klinsmann Sousa",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.61.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1"
+  }
+}
